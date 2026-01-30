@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Data artifacts
+data/*.db
+data/*.index
+data/*.npy
+
+# Logs
+*.log
+
+# Docker
+*.tar

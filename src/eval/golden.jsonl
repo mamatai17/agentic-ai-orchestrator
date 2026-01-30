@@ -1,0 +1,3 @@
+{"query":"Which segment churned most and why? cite docs","must_contain":["Segment breakdown","Likely drivers"],"must_have_tools":["sql","vector"]}
+{"query":"What do our docs say about churn drivers? cite docs","must_contain":["Likely drivers"],"must_have_tools":["vector"]}
+{"query":"What percent churned in the top segment?","must_contain":["Approx churn rate"],"must_have_tools":["sql","python"]}
