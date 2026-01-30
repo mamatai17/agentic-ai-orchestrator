@@ -54,9 +54,13 @@ Deployment
 Architecture Overview
 
 Client Query
+
 ↓
+
 LangChain Agent
+
 ↓
+
 Tool Calls (as needed)
 
 	SQL Analytics (SQLite)
